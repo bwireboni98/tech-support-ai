@@ -1,0 +1,12 @@
+{
+  "name": "tech-support-ai-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js + Express backend API for Tech Support AI (Neon DB + Google Gemini API)",
+  "scripts": {
+    "dev": "echo Phase 1: wire Express server entry (src/server.js)",
+    "start": "echo Phase 1: wire Express server entry (src/server.js)",
+    "test": "echo Phase 1: add backend unit and integration tests"
+  }
+}

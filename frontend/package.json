@@ -1,0 +1,12 @@
+{
+  "name": "tech-support-ai-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Web frontend for Tech Support AI (React + Vite)",
+  "scripts": {
+    "dev": "echo Phase 2: scaffold React + Vite app",
+    "build": "echo Phase 2: build React + Vite app",
+    "preview": "echo Phase 2: preview production build"
+  }
+}
