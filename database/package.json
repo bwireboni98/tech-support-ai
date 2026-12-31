@@ -1,0 +1,9 @@
+{
+  "name": "tech-support-ai-database",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Neon PostgreSQL schema, migrations, and seed scripts for Tech Support AI",
+  "scripts": {
+    "info": "echo Run SQL files in ./migrations in numeric order against your Neon branch."
+  }
+}
