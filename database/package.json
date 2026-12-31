@@ -2,8 +2,13 @@
   "name": "tech-support-ai-database",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "description": "Neon PostgreSQL schema, migrations, and seed scripts for Tech Support AI",
   "scripts": {
-    "info": "echo Run SQL files in ./migrations in numeric order against your Neon branch."
+    "migrate": "node scripts/migrate.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "pg": "^8.14.1"
   }
 }
