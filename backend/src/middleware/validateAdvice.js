@@ -3,6 +3,7 @@ import { HttpError } from '../utils/httpError.js';
 
 const askContextSchema = z.object({
   work_type: z.string().trim().min(1).max(120).optional(),
+  company_preference: z.string().trim().min(1).max(120).optional(),
   budget: z.number().positive().max(1_000_000_000).optional(),
   currency: z.string().trim().min(2).max(10).optional(),
   device_category: z.string().trim().min(1).max(80).optional(),

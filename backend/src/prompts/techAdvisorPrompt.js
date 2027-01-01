@@ -51,6 +51,7 @@ Your goal is to help students, professionals, creators, small businesses, and ev
   const details = [];
   if (context.device_category) details.push(`Device category: ${context.device_category}`);
   if (context.work_type) details.push(`Primary work/use case: ${context.work_type}`);
+  if (context.company_preference) details.push(`Preferred brand/company: ${context.company_preference}`);
   if (typeof context.budget === 'number' && Number.isFinite(context.budget)) {
     const currency = context.currency || 'USD';
     details.push(`Budget: ${context.budget} ${currency}`);
