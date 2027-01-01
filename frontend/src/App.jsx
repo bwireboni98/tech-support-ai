@@ -11,7 +11,7 @@ import {
 const STORAGE_KEY = 'tech_support_ai_conversation_uuid';
 
 const DEFAULT_FILTERS = {
-  deviceCategory: 'Laptop',
+  deviceCategory: 'Laptop — Developer / Workstation',
   currency: 'TZS',
   budget: 1500000,
   workType: 'Software Development',
