@@ -1,10 +1,10 @@
-# Work Plan & Roadmap — Tech Support AI
+# Work Plan & Roadmap - Tech Support AI
 
 This plan breaks delivery into focused phases so every feature is built on its own branch, committed atomically, reviewed via Pull Request into `develop`, and never pushed directly to `main`.
 
 ---
 
-## Phase 0 — Foundation & Planning (Current Phase)
+## Phase 0 - Foundation & Planning (Current Phase)
 
 - [x] Initialize private GitHub repository (`bwireboni98/tech-support-ai`)
 - [x] Establish `main` (untouched bootstrap) and `develop` (default integration branch)
@@ -16,7 +16,7 @@ This plan breaks delivery into focused phases so every feature is built on its o
 
 ---
 
-## Phase 1 — Database & Backend MVP
+## Phase 1 - Database & Backend MVP
 
 **Goal:** Working REST API backed by Neon PostgreSQL and Google Gemini API.
 
@@ -31,7 +31,7 @@ This plan breaks delivery into focused phases so every feature is built on its o
 
 ---
 
-## Phase 2 — Frontend Web App
+## Phase 2 - Frontend Web App
 
 **Goal:** Fast, clean, mobile-friendly advisor interface for work-type + budget device recommendations.
 
@@ -45,7 +45,7 @@ This plan breaks delivery into focused phases so every feature is built on its o
 
 ---
 
-## Phase 3 — Vercel Deployment & Hardening
+## Phase 3 - Vercel Deployment & Hardening
 
 **Goal:** Live staging & production environments on Vercel with Neon branches.
 
@@ -58,7 +58,7 @@ This plan breaks delivery into focused phases so every feature is built on its o
 
 ---
 
-## Phase 4 — Verified Knowledge Base & RAG (Future)
+## Phase 4 - Verified Knowledge Base & RAG (Future)
 
 **Goal:** Fulfill the stakeholder's long-term extensibility requirement with curated device specs and local pricing data.
 

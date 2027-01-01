@@ -1,4 +1,4 @@
-# Database Schema — Tech Support AI (Neon PostgreSQL)
+# Database Schema - Tech Support AI (Neon PostgreSQL)
 
 ## Core Tables (Phase 1)
 
@@ -31,7 +31,7 @@ Stores user questions and assistant answers linked to a conversation.
 
 ---
 
-## Planned Future Tables (Phase 4 — Verified Knowledge Base / RAG)
+## Planned Future Tables (Phase 4 - Verified Knowledge Base / RAG)
 
 - `device_catalog`: verified device specs, categories, release years, and target work profiles.
 - `device_price_ranges`: regional currency price bands (e.g., TZS, USD) with last-verified timestamps.

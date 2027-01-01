@@ -1,4 +1,4 @@
-# Database — Neon PostgreSQL
+# Database - Neon PostgreSQL
 
 This folder owns the schema design, SQL migrations, and seed scripts for **Tech Support AI** running on **Neon DB (Serverless PostgreSQL)**.
 

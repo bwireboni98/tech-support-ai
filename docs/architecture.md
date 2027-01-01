@@ -1,4 +1,4 @@
-# System Architecture — Tech Support AI
+# System Architecture - Tech Support AI
 
 ## 1. Vision & Domain
 
@@ -8,7 +8,7 @@
 - **The budget they have** (flexible currency support, e.g., TZS / USD, with realistic trade-offs and upgrade paths).
 - **Constraints & context** (portability, battery life, repairability, local availability, OS preference, longevity).
 
-The system uses the **Google Gemini API** from a secure **Node.js** backend — no custom model training is required. The Gemini API key is strictly server-side and never exposed to the browser or client code.
+The system uses the **Google Gemini API** from a secure **Node.js** backend - no custom model training is required. The Gemini API key is strictly server-side and never exposed to the browser or client code.
 
 ---
 
@@ -99,7 +99,7 @@ See [database/docs/schema.md](../database/docs/schema.md) for full SQL definitio
 ## 7. Security Principles
 
 - `GEMINI_API_KEY` is stored exclusively in backend environment variables (`.env` locally, Vercel Environment Variables in production).
-- Never commit `.env` files — only `.env.example` templates are tracked in Git.
+- Never commit `.env` files - only `.env.example` templates are tracked in Git.
 - Validate all incoming payloads strictly before calling the database or Gemini API.
 - Parameterized SQL queries only to prevent SQL injection.
 - CORS restricted to configured `ALLOWED_ORIGINS` (the frontend domain).
@@ -111,6 +111,6 @@ See [database/docs/schema.md](../database/docs/schema.md) for full SQL definitio
 ## 8. Future-Ready Architecture (RAG & Verified Device Catalog)
 
 Following the stakeholder requirement to prepare for adding verified domain documents later, the backend isolates:
-- `src/prompts/` — system instructions separated from controller logic.
-- `src/services/geminiService.js` — AI provider abstraction (model configurable via `GEMINI_MODEL`).
-- `src/services/knowledgeService.js` (planned Phase 4) — pluggable retrieval layer for verified device specs, local price bands, and buying guides stored in Neon PostgreSQL (`pgvector` / full-text search).
+- `src/prompts/` - system instructions separated from controller logic.
+- `src/services/geminiService.js` - AI provider abstraction (model configurable via `GEMINI_MODEL`).
+- `src/services/knowledgeService.js` (planned Phase 4) - pluggable retrieval layer for verified device specs, local price bands, and buying guides stored in Neon PostgreSQL (`pgvector` / full-text search).
