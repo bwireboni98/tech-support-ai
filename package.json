@@ -1,0 +1,17 @@
+{
+  "name": "tech-support-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Monorepo root for Tech Support AI (frontend, backend, database)",
+  "scripts": {
+    "build": "npm --prefix frontend run build",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "db:info": "npm --prefix database run info"
+  },
+  "dependencies": {
+    "@neon/config": "^1.20.2",
+    "@neon/env": "^2.2.3"
+  }
+}
