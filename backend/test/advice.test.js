@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import http from 'node:http';
 import { describe, it } from 'node:test';
 import app from '../src/app.js';
+import { closePool } from '../src/config/db.js';
 import { createAdviceController } from '../src/controllers/adviceController.js';
 import { buildTechAdvisorPrompt } from '../src/prompts/techAdvisorPrompt.js';
 import { formatMessagesForGemini, generateTechAdvice } from '../src/services/geminiService.js';
@@ -176,6 +177,7 @@ describe('HTTP Routes Integration Smoke Test', () => {
       assert.equal(badHistoryRes.status, 400);
     } finally {
       await new Promise((resolve) => server.close(resolve));
+      await closePool();
     }
   });
 });
