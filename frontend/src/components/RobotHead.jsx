@@ -1,7 +1,7 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
 
 /**
- * Light-mode Discky Robot Head (head only — no torso/arms) adapted from:
+ * Light-mode Discky Robot Head (head only - no torso/arms) adapted from:
  * C:\Users\lusam\OneDrive\Documents\projects\Discky_Model\frontend\
  *
  * Preserves the exact 3-antenna silhouette, side ear pods, glossy glass visor,

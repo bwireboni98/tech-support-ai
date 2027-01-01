@@ -271,12 +271,12 @@ export const WORK_PROFILES = [
 
 export const DEVICE_TYPES = [
   // Computers & Laptops
-  { name: 'Laptop — Developer / Workstation', category: 'Computers' },
-  { name: 'Laptop — Ultrabook / Portable', category: 'Computers' },
-  { name: 'Laptop — Business / Enterprise', category: 'Computers' },
-  { name: 'Laptop — Gaming / High Performance', category: 'Computers' },
-  { name: 'Laptop — 2-in-1 Convertible', category: 'Computers' },
-  { name: 'Laptop — Budget / Student', category: 'Computers' },
+  { name: 'Laptop - Developer / Workstation', category: 'Computers' },
+  { name: 'Laptop - Ultrabook / Portable', category: 'Computers' },
+  { name: 'Laptop - Business / Enterprise', category: 'Computers' },
+  { name: 'Laptop - Gaming / High Performance', category: 'Computers' },
+  { name: 'Laptop - 2-in-1 Convertible', category: 'Computers' },
+  { name: 'Laptop - Budget / Student', category: 'Computers' },
   { name: 'Desktop PC / Custom Tower', category: 'Computers' },
   { name: 'Workstation PC (CAD / 3D / AI)', category: 'Computers' },
   { name: 'Mini-PC', category: 'Computers' },

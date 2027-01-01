@@ -1,4 +1,4 @@
-# Frontend — Tech Support AI Web App
+# Frontend - Tech Support AI Web App
 
 Web interface for **Tech Support AI** allowing users to describe their work, budget, and priorities and receive tailored device recommendations in a multi-turn conversation.
 
