@@ -1,12 +1,22 @@
 {
   "name": "tech-support-ai-frontend",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Web frontend for Tech Support AI (React + Vite)",
+  "description": "Light-mode Tech Support AI advisor chat UI with integrated budget, needs, and brand filters",
   "scripts": {
-    "dev": "echo Phase 2: scaffold React + Vite app",
-    "build": "echo Phase 2: build React + Vite app",
-    "preview": "echo Phase 2: preview production build"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-markdown": "^10.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.2.0"
   }
 }
