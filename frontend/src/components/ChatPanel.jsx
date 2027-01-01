@@ -34,7 +34,7 @@ function MessageBubble({ msg }) {
     <div className={`msg-row ${isUser ? 'msg-row--user' : 'msg-row--assistant'}`}>
       {!isUser && (
         <div className="msg-avatar">
-          <RobotHead size={34} />
+          <RobotHead size={38} trackCursor={false} />
         </div>
       )}
       <div className={`msg-bubble ${isUser ? 'msg-bubble--user' : 'msg-bubble--assistant'}`}>
@@ -133,7 +133,7 @@ export default function ChatPanel({
         ) : messages.length === 0 ? (
           <div className="chat-empty">
             <div className="chat-empty__mascot">
-              <RobotHead size={96} mood="idle" />
+              <RobotHead size={132} mood="idle" />
             </div>
             <h1>Smart Tech &amp; Budget Advisor</h1>
             <p className="chat-empty__subtitle">
