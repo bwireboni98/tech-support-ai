@@ -1,4 +1,4 @@
-# API Contract — Tech Support AI
+# API Contract - Tech Support AI
 
 Base URL:
 - Local development: `http://localhost:3001/api`
@@ -78,11 +78,11 @@ Submits a technology/device advisory question, persists the conversation and mes
 ```
 
 **Error Responses:**
-- `400 Bad Request` / `422 Unprocessable Entity` — validation failure
-- `404 Not Found` — supplied `conversation_uuid` does not exist
-- `429 Too Many Requests` — rate limit exceeded
-- `502 Bad Gateway` — Gemini API unavailable or returned an error/empty response
-- `500 Internal Server Error` — unexpected server error
+- `400 Bad Request` / `422 Unprocessable Entity` - validation failure
+- `404 Not Found` - supplied `conversation_uuid` does not exist
+- `429 Too Many Requests` - rate limit exceeded
+- `502 Bad Gateway` - Gemini API unavailable or returned an error/empty response
+- `500 Internal Server Error` - unexpected server error
 
 ```json
 {
@@ -125,5 +125,5 @@ Fetches the full ordered message history for an existing conversation.
 ```
 
 **Error Responses:**
-- `400 Bad Request` — invalid UUID format
-- `404 Not Found` — conversation not found
+- `400 Bad Request` - invalid UUID format
+- `404 Not Found` - conversation not found

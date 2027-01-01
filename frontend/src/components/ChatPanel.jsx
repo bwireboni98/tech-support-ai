@@ -137,7 +137,7 @@ export default function ChatPanel({
             </div>
             <h1>Smart Tech &amp; Budget Advisor</h1>
             <p className="chat-empty__subtitle">
-              Tell me your budget, the work you do, and your favorite brand on the left — or just ask a question below. I&apos;ll analyze the best device options for you using Google Gemini.
+              Tell me your budget, the work you do, and your favorite brand on the left - or just ask a question below. I&apos;ll analyze the best device options for you using Google Gemini.
             </p>
             <div className="starter-grid">
               {STARTER_PROMPTS.map((prompt) => (

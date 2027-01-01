@@ -2,7 +2,7 @@
 
 An AI-powered **technology & device advisory platform** that helps users choose the right device (laptops, smartphones, tablets, desktops, and accessories) based on the **work they do** and the **budget they have**.
 
-This project follows the core stakeholder requirements from the reference AI assistant specification (secure backend-only AI API, specialized system instructions, multi-turn conversation history, persistent database schema, rate limiting, REST/JSON API, future RAG readiness) — re-imagined with our own vision and modern Node.js stack.
+This project follows the core stakeholder requirements from the reference AI assistant specification (secure backend-only AI API, specialized system instructions, multi-turn conversation history, persistent database schema, rate limiting, REST/JSON API, future RAG readiness) - re-imagined with our own vision and modern Node.js stack.
 
 ---
 
@@ -13,7 +13,7 @@ This project follows the core stakeholder requirements from the reference AI ass
 | **Frontend** | React + Vite (`frontend/`) |
 | **Backend** | Node.js + Express (`backend/`) |
 | **AI Provider** | Google Gemini API (server-side only via `GEMINI_API_KEY`) |
-| **Database** | Neon DB — Serverless PostgreSQL (`database/`) |
+| **Database** | Neon DB - Serverless PostgreSQL (`database/`) |
 | **Deployment** | Vercel (separate frontend & backend projects) |
 
 ---

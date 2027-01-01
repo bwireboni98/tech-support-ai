@@ -11,7 +11,7 @@ import {
 const STORAGE_KEY = 'tech_support_ai_conversation_uuid';
 
 const DEFAULT_FILTERS = {
-  deviceCategory: 'Laptop — Developer / Workstation',
+  deviceCategory: 'Laptop - Developer / Workstation',
   currency: 'TZS',
   budget: 1500000,
   workType: 'Software Development',
@@ -123,7 +123,7 @@ export default function App() {
     const brandText =
       filters.companyPreference && filters.companyPreference !== 'No Preference'
         ? `My preferred company/brand is ${filters.companyPreference}.`
-        : 'I have no strict brand preference — recommend the best value options.';
+        : 'I have no strict brand preference - recommend the best value options.';
 
     const prompt = `Please analyze my budget of ${Number(filters.budget).toLocaleString()} ${filters.currency} for a ${filters.deviceCategory.toLowerCase()} in ${filters.region || 'my region'}. My main work/use case is ${filters.workType}. ${brandText} Give me Best Value, Balanced, and Stretch options, explain why the specs fit my work, and tell me if I should consider new or refurbished.`;
     sendMessage(prompt);

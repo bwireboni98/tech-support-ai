@@ -1,4 +1,4 @@
-# Backend — Tech Support AI API (Node.js + Express)
+# Backend - Tech Support AI API (Node.js + Express)
 
 Serverless-ready Node.js REST API connecting the frontend to **Neon PostgreSQL** and the **Google Gemini API**. All AI secrets stay strictly inside this folder.
 
