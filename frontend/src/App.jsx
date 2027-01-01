@@ -4,8 +4,7 @@ import FilterPanel from './components/FilterPanel.jsx';
 import RobotHead from './components/RobotHead.jsx';
 import {
   askAdvisor,
-  fetchConversationHistory,
-  fetchHealth
+  fetchConversationHistory
 } from './services/api.js';
 
 const STORAGE_KEY = 'tech_support_ai_conversation_uuid';
@@ -39,15 +38,7 @@ export default function App() {
   const [isLoading, setIsLoading] = useState(false);
   const [isLoadingHistory, setIsLoadingHistory] = useState(false);
   const [error, setError] = useState('');
-  const [health, setHealth] = useState(null);
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
-
-  // Check backend health on load
-  useEffect(() => {
-    fetchHealth()
-      .then(setHealth)
-      .catch(() => setHealth({ status: 'offline' }));
-  }, []);
 
   // Restore saved conversation history if present
   useEffect(() => {
@@ -136,10 +127,6 @@ export default function App() {
     setError('');
   };
 
-  const statusOk = health?.status === 'ok';
-  const dbOk = health?.database?.status === 'ok';
-  const aiOk = health?.ai?.configured === true;
-
   return (
     <div className="app-shell">
       {/* Top Header */}
@@ -150,17 +137,6 @@ export default function App() {
             <div className="brand-title">Tech Support AI</div>
             <div className="brand-subtitle">Budget, Needs &amp; Brand Device Advisor</div>
           </div>
-        </div>
-
-        <div className="status-pills" aria-label="Service status">
-          <span className={`status-pill ${statusOk && aiOk ? 'status-pill--ok' : 'status-pill--warn'}`}>
-            <i />
-            Gemini {aiOk ? 'Ready' : 'Pending'}
-          </span>
-          <span className={`status-pill ${dbOk ? 'status-pill--ok' : 'status-pill--warn'}`}>
-            <i />
-            Neon DB {dbOk ? 'Connected' : 'Pending'}
-          </span>
         </div>
       </header>
 
