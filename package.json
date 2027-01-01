@@ -4,6 +4,7 @@
   "private": true,
   "description": "Monorepo root for Tech Support AI (frontend, backend, database)",
   "scripts": {
+    "build": "npm --prefix frontend run build",
     "dev:backend": "npm --prefix backend run dev",
     "dev:frontend": "npm --prefix frontend run dev",
     "build:frontend": "npm --prefix frontend run build",
