@@ -6,27 +6,34 @@ import pg from 'pg';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const rootDir = path.resolve(__dirname, '..');
+const dbRootDir = path.resolve(__dirname, '..');
+const repoRootDir = path.resolve(dbRootDir, '..');
 
-dotenv.config({ path: path.join(rootDir, '.env') });
+// Prefer database/.env if present, then fall back to repo root .env.local / .env written by `neon deploy`.
+dotenv.config({ path: path.join(dbRootDir, '.env') });
+dotenv.config({ path: path.join(repoRootDir, '.env.local') });
+dotenv.config({ path: path.join(repoRootDir, '.env') });
 
-const databaseUrl = process.env.DATABASE_URL;
+// Neon best practice: use direct (unpooled) connection for schema migrations.
+const databaseUrl = (process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL || '').trim();
 if (!databaseUrl) {
-  console.error('Missing DATABASE_URL in database/.env or environment.');
+  console.error('Missing DATABASE_URL_UNPOOLED / DATABASE_URL in database/.env or repo .env.local.');
   process.exit(1);
 }
 
 const { Client } = pg;
 
 async function runMigrations() {
-  const migrationsDir = path.join(rootDir, 'migrations');
+  const migrationsDir = path.join(dbRootDir, 'migrations');
   const files = (await fs.readdir(migrationsDir))
     .filter((file) => file.endsWith('.sql'))
     .sort();
 
   const client = new Client({
     connectionString: databaseUrl,
-    ssl: databaseUrl.includes('localhost') ? false : { rejectUnauthorized: false }
+    ssl: databaseUrl.includes('localhost') || databaseUrl.includes('127.0.0.1')
+      ? false
+      : { rejectUnauthorized: false }
   });
 
   await client.connect();
